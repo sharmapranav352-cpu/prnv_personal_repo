@@ -1,0 +1,1 @@
+select * from test_python limit 10;
